@@ -11,3 +11,6 @@ Below the _Create or add data to dataset_ label are the parameters that is used 
 If its set to true the program will expect a existing dataset. If you want to add data to a existing data set. set that value to true
 1. the _classification_ parameter will determine if the data added is a anomaly or a normal image
 1. If you are good with the parameters. Click the _Create Dataset_ to create or update the dataset. You can see the process by looking at the terminal.
+1. Two viewport **MUST** open and you **must** be able to see image through it. this will be your viewport to see if the image is in frame. The big viewport is what the camera see and the smaller viewport will be the final image that will be added to the dataset
+1. To capture and save current frame. click one of the frame and click the letter **c** on your keyboard after that you must see the following in the terminal. Image below
+ 
