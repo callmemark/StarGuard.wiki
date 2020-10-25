@@ -12,5 +12,7 @@ If its set to true the program will expect a existing dataset. If you want to ad
 1. the _classification_ parameter will determine if the data added is a anomaly or a normal image
 1. If you are good with the parameters. Click the _Create Dataset_ to create or update the dataset. You can see the process by looking at the terminal.
 1. Two viewport **MUST** open and you **must** be able to see image through it. this will be your viewport to see if the image is in frame. The big viewport is what the camera see and the smaller viewport will be the final image that will be added to the dataset
-1. To capture and save current frame. click one of the frame and click the letter **c** on your keyboard after that you must see the following in the terminal. Image below
+1. To capture and save current frame. click one of the frame and click the letter **c** on your keyboard after that you must see the following in the terminal (Image below). <br>
+![Guide image](https://github.com/callmemark/StarGuard/blob/main/wikiimages/Screenshot%20(16).png)
+1. check the directory where the program run and a csv file must be created
  
