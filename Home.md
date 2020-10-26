@@ -1,6 +1,6 @@
 Welcome to the StarGuard wiki!
 
-#Table of contents
+# Table of contents
 1. https://github.com/callmemark/StarGuard/wiki/How-to-create-dataset
 1. https://github.com/callmemark/StarGuard/wiki/Methods
 
