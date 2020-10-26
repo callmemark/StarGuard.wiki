@@ -1,6 +1,16 @@
 Welcome to the StarGuard wiki!
 
 Starguard is a demo application of machine learning on python for anomaly detection.
+# **Installation and setup**
+1. clone or download the the repository
+1. To get all necessary libraries download the following using pip install command.
+* pip install sklearn
+* pip install numpy
+* pip install matplotlib
+* pip install scikit-image
+* pip install opencv-python
+* pip install pandas
+
 
 # **How does it work?**<br>
 This program can be use in two ways. User can use the graphical user interface and the main module. The program work the same way our eyes work but in more detailed way. The program use opencv2 a python library that is used for computer vision. a camera will be the eyes of this model. The way computer see an image is by numbers. Image is just a big set of numbers stored in a number array. this numbers represent pixel on the image. A slight change in pixel can be detected by computers and computers never blink.
