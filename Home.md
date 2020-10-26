@@ -1,8 +1,8 @@
 Welcome to the StarGuard wiki!
 
 # Table of contents
-1. https://github.com/callmemark/StarGuard/wiki/How-to-create-dataset
-1. https://github.com/callmemark/StarGuard/wiki/Methods
+1. How to create dataset -- https://github.com/callmemark/StarGuard/wiki/How-to-create-dataset
+1. List of methods -- https://github.com/callmemark/StarGuard/wiki/Methods
 
 Starguard is a demo application of machine learning on python for anomaly detection.
 # **Installation and setup**
