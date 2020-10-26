@@ -1,5 +1,5 @@
 # **Starguard Methods**
-*  `stg.module.help()` Print out all of the methods and its parameters <br><br>
+* `help()` Print out all of the methods and its parameters <br><br>
 * `knnAlgorithmDetector(dataset name.csv, image dir)`  Return a prediction. type str <br><br>
 * `testDatasetAccuracy(dataset name.csv)` print the accuracy of the dataset <br><br>
 * `showDataset(dataset name.csv)` print the dataset <br><br>
