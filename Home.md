@@ -11,7 +11,7 @@ It is advisable to use this program in this way.
 # **1st**<br>
 ### Create a dataset using the this program<br>
 the program come with a method to create a dataset to use for anomaly detection. It is advisable to use the programs method because the program will follow the standard format of the dataset that this program is working with.<br>
-[https://github.com/callmemark/StarGuard/wiki/How-to-create-dataset](Wiki link)
+wiki link: https://github.com/callmemark/StarGuard/wiki/How-to-create-dataset
 
 # **2nd**<br>
 ### Improve the dataset<br>
