@@ -27,7 +27,7 @@ If its set to true the program will expect a existing dataset. If you want to ad
 1. In your terminal navigate to the folder where the program is downloaded
 1. run python on your terminal 
 1. import the the main module with the code `import Starguard as stg`
-1. after its imported use the code `stg.module.createDatasetByCV()` refer to the method guide for the parameters: https://github.com/callmemark/StarGuard/wiki/Methods
+1. after its imported use the code `stg.module.createDatasetByCV()` refer to the method guide for the parameters: https://github.com/callmemark/StarGuard/wiki/Methods#createdatasetbycvdataset_namecsv-add_data--bool-data_classification--normal-or-anomaly-str
 1. Two viewport **MUST** open and you **must** be able to see image through it. this will be your viewport to see if the image is in frame. The big viewport is what the camera see and the smaller viewport will be the final image that will be added to the dataset
 1. To capture and save current frame. click one of the frame and click the letter **c** on your keyboard after that you must see the following in the terminal (Image below, disregard the error if a "newdataset added" message is seen). <br>
 ![Guide image](https://github.com/callmemark/StarGuard/blob/main/wikiimages/Screenshot%20(25).png)
