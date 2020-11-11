@@ -14,6 +14,7 @@ Starguard is a demo application of machine learning on python for anomaly detect
 * pip install scikit-image
 * pip install opencv-python
 * pip install pandas
+* pip install Pillow
 
 
 # **How does it work?**<br>
